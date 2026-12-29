@@ -51,8 +51,8 @@ modules:
       - --with-png
     sources:
       - type: archive
-        url: https://github.com/ImageMagick/ImageMagick/archive/7.1.2-27.tar.gz
-        sha256: 485dad5226fda2417ea65f3eb6e3f63e7d5dfacacdf6f57f9c39b6ef1e3cb667
+        url: https://github.com/ImageMagick/ImageMagick/archive/7.1.2-39.tar.gz
+        sha256: 963130f248a8282fc5caa3cb65b1dada8cd6092229b08976839a24c9ee5a5f74
         x-checker-data:
           type: anitya
           project-id: 1372
@@ -89,8 +89,8 @@ modules:
       - --disable-rpath
     sources:
       - type: archive
-        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.2.tar.gz
-        sha256: 3243ffbc8ea4d4ac22ddc7dd2a1dc54c57874c40648b60ff97009763554eaf13
+        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.5.tar.gz
+        sha256: b46a99a5e56ea8f027e9315dd0a149f37b72257d56c61d415d6293d43674f43d
         x-checker-data:
           type: html
           url: https://kerberos.org/dist/
